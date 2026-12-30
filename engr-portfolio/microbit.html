@@ -3,7 +3,7 @@
 <html>
 
 <head>
-    <title>Engineering Portfolio by Aishwarya Kumaran</title>
+    <title>Micro:bit Projects by Aishwarya Kumaran</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
     <link href="../styles.css" rel="stylesheet" type="text/css" />
@@ -15,7 +15,7 @@
     <div class="two-col">
         <div class="side-bar">
             <div class="top-bar">
-                <a href="index.html"><img id="profile-pic" src="../images/graphics/profile-pic.png"></a>
+                <a href="../index.html"><img id="profile-pic" src="../images/graphics/profile-pic.png"></a>
 
                 <svg id="my-name-outliney" width="200" height="50" viewBox="0 0 1000 226" fill="none"
                     xmlns="http://www.w3.org/2000/svg">
@@ -53,44 +53,47 @@
 
         <div class="aside-content">
             <div class="about-text">
-                <header>
-                    <h1>Micro:bit Experiments&nbsp;</h1>
-                    <p>
-                        A collection of small projects exploring embedded systems,
-                        sensors, and physical computing.
-                    </p>
-                </header><br><br>
+                <p class="sub-page-nav">
+                    <a href="../engr-portfolio.html">Engineering</a> &gt; Micro:bit Hardware Projects
+                </p><br>
+
+                <h1>Micro:bit Experiences&nbsp;</h1>
+                <p>
+                    A collection of small projects exploring embedded systems, sensors, and physical computing.
+                </p>
+
+                <br>
+
+                <h2>1. Digital Compass</h2>
+                <p>
+                    Built a compass that displays directional arrows on the
+                    Micro:bit's LED matrix as the device rotates.
+                </p><br>
+
+                <img src="../images/engr/microbit.png" style="height: 300px; width: auto;" alt="Digital Compass Project">
+                <br><br>
+                <h3>How It Works</h3>
+                <p>
+                    The Micro:bit reads its compass heading and uses conditional
+                    logic to select an arrow for the LED display.
+                </p><br>
+
+                <h3>What I Learned</h3>
+                <p>
+                    I explored how to translate real-time sensor readings into
+                    visual feedback.
+                </p><br>
+
+                <h3>Next Steps</h3>
+                <p>
+                    Experiment with target headings and directional error
+                    calculations to create a simple navigation prototype.
+                </p>
+
+                <br><br>
 
                 <section class="microbit-project">
-                    <h2>01. Digital Compass</h2>
-                    <p>
-                        Built a compass that displays directional arrows on the
-                        Micro:bit's LED matrix as the device rotates.
-                    </p>
-
-                    <img src="images/microbit/compass.jpg" alt="Digital Compass Project">
-
-                    <h3>How It Works</h3>
-                    <p>
-                        The Micro:bit reads its compass heading and uses conditional
-                        logic to select an arrow for the LED display.
-                    </p>
-
-                    <h3>What I Learned</h3>
-                    <p>
-                        I explored how to translate real-time sensor readings into
-                        visual feedback.
-                    </p>
-
-                    <h3>Next Steps</h3>
-                    <p>
-                        Experiment with target headings and directional error
-                        calculations to create a simple navigation prototype.
-                    </p>
-                </section><br><br>
-
-                <section class="microbit-project">
-                    <h2>02. Sound Level Visualizer</h2>
+                    <h2>2. Sound Level Visualizer</h2>
                     <p>
                         Created a sound-responsive bar graph that changes based
                         on microphone input.
@@ -102,13 +105,13 @@
                     <p>
                         The microphone measures relative sound intensity, which
                         is mapped to the number of illuminated LEDs.
-                    </p>
+                    </p><br>
 
                     <h3>What I Learned</h3>
                     <p>
                         I practiced mapping numerical sensor values to a limited
                         display range.
-                    </p>
+                    </p><br>
 
                     <h3>Next Steps</h3>
                     <p>
@@ -119,25 +122,25 @@
 
 
                 <section class="microbit-project">
-                    <h2>03. Sound-Responsive Servo</h2>
+                    <h2>3. Sound-Responsive Servo</h2>
                     <p>
                         Experimented with controlling a servo motor using
                         microphone input as an introduction to animatronics.
-                    </p>
+                    </p><br>
 
                     <img src="images/microbit/servo.jpg" alt="Sound-Responsive Servo Project">
-
+                    <br>
                     <h3>How It Works</h3>
                     <p>
                         Microphone readings are processed by the Micro:bit
                         and used to control the connected servo.
-                    </p>
+                    </p><br>
 
                     <h3>What I'm Exploring</h3>
                     <p>
                         Sensor-to-actuator interaction, responsiveness, and
                         controlling physical motion through software.
-                    </p>
+                    </p><br>
 
                     <h3>Next Steps</h3>
                     <p>
@@ -153,6 +156,6 @@
 
 </body>
 
-<script src="script.js"></script>
+<script src="../script.js"></script>
 
 </html>

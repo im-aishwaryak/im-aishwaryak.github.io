@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const session = Math.floor(seconds / SESSION_SECONDS);
     if (seeded(`${date}-session-${session}`) >= chance) {
-      el.textContent = chance === 0 ? "Probably asleep 😴" : "Not listening to anything right now";
+      el.textContent = chance === 0 ? "Probably asleep ..." : "Not listening to anything right now";
       return;
     }
 

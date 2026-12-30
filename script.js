@@ -1,7 +1,7 @@
 const phrases = [
   "an Engineer. ",
   "a Researcher. ",
-  "a whimsical tech girlie :) ",
+  "a whimsical stem girlie :) ",
   "a DIY Kid @ <3 ",
 ];
 
