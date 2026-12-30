@@ -307,12 +307,12 @@ img {
 }
 
 #hobbies-outliney {
-  --outline-length: 5000;
-  width: 400px;
+  --outline-length: 4000;
+  width: 470px;
 }
 
 #journal-outliney {
-  --outline-length: 2000;
+  --outline-length: 4000;
   width: 375px;
 }
 
@@ -329,7 +329,7 @@ img {
 
 #hobbies-outliney,
 #hobbies-outliney path {
-  animation-duration: 75s;
+  animation-duration: 15s;
 }
 
 #journal-outliney,

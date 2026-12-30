@@ -49,25 +49,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     typeEffect();
   }
-
-  // "Currently Listening" logic
-  function currentlyListening() {
-    const artists = Object.keys(songsByArtist);
-    let randomArtist, randomSong;
-
-    do {
-      randomArtist = artists[Math.floor(Math.random() * artists.length)];
-      randomSong = songsByArtist[randomArtist][Math.floor(Math.random() * songsByArtist[randomArtist].length)];
-    } while (!randomSong);
-
-    const currentlyListeningElement = document.getElementById("currentlyListening");
-    if (currentlyListeningElement) {
-      currentlyListeningElement.innerHTML = 
-        `Currently vibing to <b>${randomSong}</b> by <b>${randomArtist}</b>`;
-    }
-  }
-
-  currentlyListening();
-  setInterval(currentlyListening, 45000); // Update every 45 seconds
+  
 });
 
