@@ -1,26 +1,9 @@
-const phrases = ["an Innovator. ", "a Developer. ", "a Leader. ", "an Artist. ", "a Mathematician. "];
-const songsByArtist = {
-  "yung kai": ["blue"],
-  "IVE": ["REBEL HEART"],
-  "Will Not Fear": ["Bouquet (feat. YOUHA, punchnello)"],
-  "TOMORROW X TOGETHER": ["Deja Vu", "Heaven", "Over The Moon", "ひとつの誓い (We'll Never Change)", "0X1=LOVESONG (I Know I Love You) feat. Seori", "Forty One Winks"],
-  "ROSÉ": ["gameboy", "toxic till the end", "two years", "3am", "number one girl"],
-  "Chappell Roan": ["Good Luck, Babe!"],
-  "KISS OF LIFE": ["TTG", "Sugarcoat (NATTY Solo)", "Sticky", "Chemistry", "My 808", "Igloo", "R.E.M", "Nothing"],
-  "Ariana Grande": ["Just Look Up (From Don't Look Up)", "34+35"],
-  "aespa": ["Dopamine - GISELLE Solo", "Bored! - NINGNING Solo", "Thirsty", "Flowers", "Lucid Dream"],
-  "HYBS": ["Dancing with my phone"],
-  "Bruno Mars & ROSÉ": ["APT."],
-  "HUH YUNJIN": ["love you twice"],
-  "VIVIZ": ["Shhh!", "Full Moon", "Hypnotize"],
-  "Jay Park": ["Mayday (Feat. Ty Dolla $ign)", "Taxi Blurr (Feat. NATTY from Kiss of Life)"],
-  "wave to earth": ["bad"],
-  "LE SSERAFIM": ["Swan Song"],
-  "LeeHi": ["Bye", "H.S.K.T. (feat. Wonstein)"],
-  "YOUHA": ["Flight", "Last Dance", "Satellite"],
-  "keshi": ["Like That", "beside you", "Soft Spot", "UNDERSTAND"],
-  "nothing at the moment": ["", "", "", ""]
-};
+const phrases = [
+  "an Engineer. ",
+  "a Researcher. ",
+  "a whimsical tech girlie :) ",
+  "a DIY Kid @ <3 ",
+];
 
 document.addEventListener("DOMContentLoaded", () => {
   const dynamicText = document.querySelector(".dynamic-text");
@@ -87,3 +70,4 @@ document.addEventListener("DOMContentLoaded", () => {
   currentlyListening();
   setInterval(currentlyListening, 45000); // Update every 45 seconds
 });
+
